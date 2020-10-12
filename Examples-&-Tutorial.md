@@ -4,12 +4,14 @@ CooldownsManager cooldownsManager = new CooldownsManager();
 ```
 
 * Adding reference variable for each cooldown
-```Cooldown attackCooldown;
+```
+Cooldown attackCooldown;
 Cooldown takingDamageCooldown;
 ```
 
 * choosing a cooldown duration
-```float attackCooldownDuration = 3f;
+```
+float attackCooldownDuration = 3f;
 float takingDamageCooldownDuration = 1.6f;
 ```
 
