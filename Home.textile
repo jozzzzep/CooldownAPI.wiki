@@ -1,5 +1,7 @@
 Welcome to the **UnityCooldownsHandler** wiki!
 
+* "Example & Tutorial":https://github.com/JosepeDev/UnityCooldownsHandler/wiki/Examples-&-Tutorial
+
 * CooldownsManager class
 For handeling multiple cooldowns in UnityEngine efficiently
 "INFO":https://github.com/JosepeDev/UnityCooldownsHandler/wiki/CooldownsManager
