@@ -5,5 +5,5 @@
 * [CooldownsManager](https://github.com/JosepeDev/UnityCooldownsHandler/wiki/CooldownsManager) class
 For handeling multiple cooldowns in UnityEngine efficiently
 
-* [Cooldown class](https://github.com/JosepeDev/UnityCooldownsHandler/wiki/Cooldown-Class)
+* [Cooldown](https://github.com/JosepeDev/UnityCooldownsHandler/wiki/Cooldown-Class) class
 For handeling a cooldown in UnityEngine
