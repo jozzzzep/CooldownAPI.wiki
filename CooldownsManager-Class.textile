@@ -1,4 +1,4 @@
-A class for handeling and managing multiple cooldowns efficiently.
+A class for handling and managing multiple cooldowns efficiently.
 
 Methods:
 
