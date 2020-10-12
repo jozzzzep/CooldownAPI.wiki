@@ -1,5 +1,3 @@
-An example for adding a cooldown:
-
 * Creating and adding a cooldowns manager
 ```
 CooldownsManager cooldownsManager = new CooldownsManager();
