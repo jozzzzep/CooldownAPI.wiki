@@ -1,5 +1,6 @@
 A class for handling a cooldown in Unity using a timer.
 It is recommended to create a CooldownManager inside a class you want to use cooldowns in.
+"TUTORIAL":https://github.com/JosepeDev/CooldownHandler/wiki/Examples-&-Tutorial
 
 Info and tools about the class:
 
