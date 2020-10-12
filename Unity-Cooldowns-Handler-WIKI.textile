@@ -1,4 +1,4 @@
-Welcome to the **UnityCooldownsHandler** wiki!
+Welcome to the **Unity Cooldowns Handler** wiki!
 
 * "Example & Tutorial":https://github.com/JosepeDev/UnityCooldownsHandler/wiki/Examples-&-Tutorial
 
