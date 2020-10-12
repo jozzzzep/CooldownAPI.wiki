@@ -1,7 +1,8 @@
 Welcome to the **UnityCooldownsHandler** wiki!
 
-* Cooldown Class 
-For handeling a cooldown in UnityEngine
-
-* CooldownsManager Class
+* CooldownsManager class
 For handeling multiple cooldowns efficiently
+
+* Cooldown class
+For handeling a cooldown in UnityEngine
+"INFO":https://github.com/JosepeDev/UnityCooldownsHandler/wiki/Cooldown-Class
