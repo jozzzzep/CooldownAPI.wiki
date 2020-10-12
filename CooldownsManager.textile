@@ -1,0 +1,22 @@
+A class for handeling and managing multiple cooldowns efficiently.
+
+Methods:
+
+* DecreaseCooldowns() - Call this method inside Update() to decrease all the cooldowns
+* NewCooldown() - Creates and returns a new cooldown, just input the cooldown's duration.
+
+
+TUTORIAL:
+
+# For managing cooldowns in a MonoBehaviour, create and initialize a new CooldownManager. Example: 
+```CooldownManager cooldownManager = new CooldownManager();```
+# To create a new cooldown create the reference variable in the class. Example: 
+```Cooldown nameOfYourCooldown;```
+# Inside Start() or Awake() assign each cooldown to the method NewCooldown() and input the cooldown's duration. Example:
+```Start()
+{
+    nameOfYourCooldown = CooldownManager.NewCooldown(4f);
+    nameOfSecondCooldown = CooldownManager.NewCooldown(1.6f);
+}```
+# Final step, call the method DecreaseCooldowns() inside the Update() method. This is the most important step. Example:
+```DecreaseCooldowns();```
