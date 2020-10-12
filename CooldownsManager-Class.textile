@@ -6,18 +6,4 @@ Methods:
 * NewCooldown() - Creates and returns a new cooldown, just input the cooldown's duration.
 
 
-TUTORIAL:
-
-# For managing cooldowns in a MonoBehaviour, create and initialize a new CooldownManager. Example: 
-```CooldownManager cooldownManager = new CooldownManager();```
-# To create a new cooldown create the reference variable in the class. Example: 
-```Cooldown attackCooldown;
-Cooldown takingDamageCooldown```
-# Inside Start() or Awake() assign each cooldown to the method NewCooldown() and input the cooldown's duration. Example:
-```Start()
-{
-    attackCooldown = CooldownManager.NewCooldown(4f);
-    takingDamageCooldown = CooldownManager.NewCooldown(1.6f);
-}```
-# Final step, call the method DecreaseCooldowns() inside the Update() method. This is the most important step. Example:
-```DecreaseCooldowns();```
+"TUTORIAL":https://github.com/JosepeDev/CooldownHandler/wiki/Examples-&-Tutorial
