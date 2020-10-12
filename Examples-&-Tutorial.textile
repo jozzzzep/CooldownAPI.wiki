@@ -68,3 +68,6 @@ attackCooldown.ActivateCooldown(6f);```
 
 * If you want to change the value of the default cooldown, call ChangeDefaultDurationValue() and input a new duration value
 ```attackCooldown.ChangeDeafultDurationValue(7f);```
+
+* You can also deactivate the cooldown using method DeactivateCooldown() it'll set the value of the time to 0
+```attackCooldown.DeactivateCooldown();```
