@@ -1,14 +1,14 @@
-A class for handeling a cooldown in Unity using a timer.
+A class for handling a cooldown in Unity using a timer.
 It is recommended to create a CooldownManager inside a class you want to use cooldowns in.
 
 Info and tools about the class:
 
 Properties:
 * isActive - Call this bool for checking if the cooldown is active (timer higher than 0 = active)
-* Duration - Returns the value of the current deafult duration
+* Duration - Returns the value of the current default duration
 
 Methods:
 * DecreaseCooldown() - Call this method on Update() for each cooldown you have (don't worry about it if you use the manager)
-* ActivateCooldown() - Call this for activating the cooldown. If you don't input a duration, the deafult one will be used
+* ActivateCooldown() - Call this for activating the cooldown. If you don't input a duration, the default one will be used
 * ResetCooldown() - If you want to deactivate the cooldown
-* ChangeDeafultDurationValue() - Call this if you want to change the deafult Duration value after the declaration
+* ChangeDefaultDurationValue() - Call this if you want to change the default Duration value after the declaration
