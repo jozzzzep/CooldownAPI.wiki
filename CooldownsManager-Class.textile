@@ -6,4 +6,4 @@ Methods:
 * NewCooldown() - Creates and returns a new cooldown, just input the cooldown's duration.
 
 
-"TUTORIAL":https://github.com/JosepeDev/CooldownHandler/wiki/Examples-&-Tutorial
+"TUTORIAL":https://github.com/JosepeDev/Cooldown-System/wiki/Examples-&-Tutorial
